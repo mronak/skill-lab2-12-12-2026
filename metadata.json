@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Data Extractor",
+  "description": "Extract structured invoice and receipt data with Gemini JSON schemas and deterministic rule-based validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
